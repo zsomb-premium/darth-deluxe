@@ -1,9 +1,8 @@
 {
  "id": "./",
- "name": "Darths Deluxe",
- "short_name": "Darths Deluxe",
- "description": "Darts eredményjelző 12 játékosig, internet nélkül is.",
- "lang": "hu",
+ "name": "Darts Deluxe",
+ "short_name": "Darts Deluxe",
+ "description": "Darts scoreboard for up to 12 players, works offline. Darts eredményjelző 12 játékosig, internet nélkül is.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
